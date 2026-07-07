@@ -1,11 +1,24 @@
 {
   "name": "online-store",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "client": "npm run dev -w client"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^20",
+    "eslint": "^9",
+    "prettier": "^3.9.4",
+    "typescript": "^5",
+    "typescript-eslint": "^8.62.1"
+  }
 }
