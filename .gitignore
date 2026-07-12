@@ -1,8 +1,9 @@
 # dependencies
-/node_modules
+**/node_modules
 
 # env files
-.env*
+**/.env*
+!**/.env.example
 
 # testing
 **/coverage
@@ -14,3 +15,6 @@
 **/.next
 **/next-env.d.ts
 **/out
+
+# database
+**/generated/prisma
