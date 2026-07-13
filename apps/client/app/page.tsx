@@ -1,18 +1,12 @@
-import { getAllProducts } from "@online-store/database";
+import BookList from "@/components/BookList";
 
-export default async function Home() {
-  const products = await getAllProducts();
-
+export default function Home() {
   return (
     <main>
-      <h1>Online Store</h1>
-      {products.map((product) => (
-        <div key={product.id}>
-          <h2>{product.title}</h2>
-          <p>{product.author}</p>
-          <p>${product.price.toString()}</p>
-        </div>
-      ))}
+      <section className="py-20">
+        <h2 className="text-4xl font-semibold mb-13">Best Seller Books</h2>
+        <BookList />
+      </section>
     </main>
   );
 }
