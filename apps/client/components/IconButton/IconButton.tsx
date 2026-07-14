@@ -1,0 +1,16 @@
+import { ButtonHTMLAttributes, ReactNode } from "react";
+
+type IconButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
+  children: ReactNode;
+};
+
+export default function IconButton({ children, ...props }: IconButtonProps) {
+  return (
+    <button
+      className="flex h-10 w-10 items-center justify-center cursor-pointer hover:text-orange active:text-green transition duration-300"
+      {...props}
+    >
+      {children}
+    </button>
+  );
+}
