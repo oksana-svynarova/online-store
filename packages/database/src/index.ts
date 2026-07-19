@@ -1,2 +1,1 @@
-export * from "./client";
-export * from "./product.service";
+export * from "./client.js";

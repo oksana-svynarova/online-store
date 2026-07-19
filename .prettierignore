@@ -5,3 +5,4 @@ coverage
 build
 out
 package-lock.json
+packages/database/src/generated/**

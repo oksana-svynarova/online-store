@@ -1,5 +1,5 @@
 import BookCard from "../BookCard";
-import { getAllProducts } from "@online-store/database";
+import { getAllProducts } from "@/lib/api/products/products";
 
 export default async function BookList() {
   const books = await getAllProducts();
@@ -12,7 +12,7 @@ export default async function BookList() {
           imageUrl={book.imageUrl}
           title={book.title}
           author={book.author}
-          price={book.price.toNumber()}
+          price={Number(book.price)}
         />
       ))}
     </section>
