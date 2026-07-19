@@ -9,6 +9,7 @@ export default async function BookList() {
       {books.map((book) => (
         <BookCard
           key={book.id}
+          id={book.id}
           imageUrl={book.imageUrl}
           title={book.title}
           author={book.author}
