@@ -1,0 +1,29 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="135"
+  height="135"
+  viewBox="0 0 135 135"
+  fill="none"
+>
+  <g
+    stroke="#ff6900"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <!-- Outer frame -->
+    <rect x="10" y="15" width="115" height="105" rx="6"/>
+
+    <!-- Header -->
+    <line x1="10" y1="37" x2="125" y2="37"/>
+
+    <!-- Top circles -->
+    <circle cx="36" cy="26" r="4"/>
+    <circle cx="67" cy="26" r="4"/>
+    <circle cx="98" cy="26" r="4"/>
+
+    <!-- X -->
+    <line x1="50" y1="60" x2="84" y2="94"/>
+    <line x1="84" y1="60" x2="50" y2="94"/>
+  </g>
+</svg>

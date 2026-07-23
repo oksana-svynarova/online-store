@@ -6,7 +6,7 @@ export type Product = {
   author: string;
   description: string | null;
   imageUrl: string;
-  price: string;
+  price: number;
   stock: number;
   createdAt: string;
   updatedAt: string;
@@ -14,4 +14,20 @@ export type Product = {
 
 export function getAllProducts() {
   return request<Product[]>("/products");
+}
+
+export async function getOneProduct(
+  id: string,
+): Promise<Product | null> {
+  try {
+    return await request<Product>(`/products/${id}`);
+  } catch (error) {
+    if (
+      error instanceof Error &&
+      error.message === "HTTP 404"
+    ) {
+      return null;
+    }
+    throw error;
+  }
 }

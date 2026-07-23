@@ -19,11 +19,11 @@ export default function Navigation() {
           key={href}
           href={href}
           className={`
-            hover:text-orange
-            active:text-green
+            hover:text-orange-500
+            active:text-teal-500
             transition
             duration-300
-            ${pathname === href && "text-orange pointer-events-none cursor-default"}
+            ${pathname === href && "text-orange-500 pointer-events-none cursor-default"}
           `}
         >
           {label}

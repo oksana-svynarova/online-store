@@ -11,7 +11,7 @@ export default function IconButton({
 }: IconButtonProps) {
   return (
     <button
-      className="flex h-10 w-10 items-center justify-center cursor-pointer hover:text-orange active:text-green transition duration-300"
+      className="flex h-10 w-10 items-center justify-center cursor-pointer hover:text-orange-500 active:text-teal-500 transition duration-300"
       {...props}
     >
       {children}
