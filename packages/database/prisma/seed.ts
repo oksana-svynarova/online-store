@@ -1,9 +1,9 @@
-import { prisma } from "../src/client";
+import { prisma } from "../src/client.js";
 
 async function main() {
   await prisma.product.deleteMany();
   await prisma.product.createMany({
-     data: [
+    data: [
       {
         title: "Atomic Habits",
         author: "James Clear",
@@ -36,7 +36,8 @@ async function main() {
         author: "Taylor Jenkins Reid",
         description:
           "Hollywood icon Evelyn Hugo finally reveals the truth about her glamorous life, career, and seven marriages in this unforgettable novel.",
-        imageUrl: "/books/the-seven-husbands-of-evelyn-hugo.jpg",
+        imageUrl:
+          "/books/the-seven-husbands-of-evelyn-hugo.jpg",
         price: 149,
         stock: 10,
       },
